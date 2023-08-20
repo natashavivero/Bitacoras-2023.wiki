@@ -1,0 +1,5 @@
+# Bitácora capacitación 1
+
+En la primera capacitación se presentaron los conceptos básicos de la robótica, como su definición y sus leyes. El primer desafío fue el armado del Duckiebot. Para esto, primero formamos el equipo y nos guiamos por las instrucciones dadas por la empresa, repartiéndonos de manera equitativa los pasos para que todos y todas participaramos. El grupo presentó ciertos problemas con el ensamblaje, ya que dos veces se desconectó uno de los cables de uno de los motores, por lo que hubo que desarmarlo y volver a armarlo varias veces. Luego de que la empresa se encargara de arreglar las baterías, se procedió a probar que el robot funcionara correctamente en Duckietown. Sin embargo, este se movía de manera opuesta a la que debía, con lo que nos dimos cuenta que los cables quedaron conectados al revés. Dado el retraso que tuvimos por el motor, no tuvimos tiempo de arreglarlo.
+
+El desafío fue una experiencia nueva y agradable, que me entregó ciertas nociones de los robots y algunas de sus partes.
