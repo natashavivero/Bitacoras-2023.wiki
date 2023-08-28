@@ -1,0 +1,2 @@
+# Bitácora Capacitación 2
+
