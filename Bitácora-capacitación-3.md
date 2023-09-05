@@ -6,4 +6,4 @@ El desafío de la semana consistió en programar al robot, tal que este pudiera 
 
 Como grupo, tuvimos ciertos problemas a la hora de modificar el código, pues al correrlo no sucedía nada. Esto fue lo más difícil del desafío para mí, ya que me costó entender dónde y cómo hacer los cambios necesarios al código. Sin embargo, logramos hacer correctamente la suscripción al joystick. Así, al final se realizó una prueba de manejo que nuestro Duckiebot aprobó con éxito.
 
-Esta capacitación me permitió comprender más los comandos que se habían enseñado antes, así como la forma en que se crea un nodo, y cómo funciona la suscripción y la publicación, dado que fue necesario aplicar los conocimientos teóricos sobre esto en el código.
+Esta capacitación me permitió comprender más los conceptos de ROS que se habían enseñado, principalmente cómo es la creación de un nodo y el proceso de suscripción y publicación de información en tópicos, dado que fue necesario aplicar los conocimientos teóricos sobre esto en el código.
