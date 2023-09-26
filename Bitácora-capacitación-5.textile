@@ -1,6 +1,6 @@
 # Bitácora capacitación 5
 
-En la quinta capacitación, se hizo un repaso de algunos conceptos geométricos, como el teorema de Tales. El desafío consistió en estimar la distancia del robot al pato detectado, mejorar la estimación para otro tipo de objetos y calibrar la cámara del robot.
+En la quinta capacitación, se hizo un repaso de algunos conceptos geométricos, como el teorema de Tales. El desafío se dividió en tres partes: estimar la distancia del robot al pato detectado, mejorar la estimación para otro tipo de objetos y calibrar la cámara del robot.
 
 Para la primera parte del desafío, hubo que usar la relación geométrica:
 
