@@ -8,4 +8,8 @@ Para la primera parte del desafío, hubo que usar la relación geométrica:
 
 $p/f= d_r/D_r$
 
-donde $p$ es el tamaño del objeto en pixeles, $f$ la distancia focal, $d_r$ el tamaño real y $D_r$ la distancia real, que es lo que hay que estimar. Las primeras tres variables son conocidas: $p$ es la altura h del rectángulo que encierra al pato, $f$ se obtuvo a partir de estimaciones de grupos anteriores y $d_r$ lo medimos con una regla. En este sentido, programamos la cámara para que la consola entregue el 
+donde $p$ es el tamaño del objeto en pixeles, $f$ la distancia focal, $d_r$ el tamaño real y $D_r$ la distancia real, que es lo que hay que estimar. Las primeras tres variables son conocidas: $p$ es la altura h del rectángulo que encierra al pato, $f$ se obtuvo a partir de calibraciones de grupos anteriores y $d_r$ lo medimos con una regla. En este sentido, programamos la cámara para que se imprima la distancia real de la cámara al objeto (pato).
+
+Una vez realizada la primera parte, procedimos a modificar el template de la capacitación anterior, en el cual repetimos los pasos de dicha clase para que, además del color amarillo, detecte el color verde (elegido arbitrariamente). La última parte del desafío, que era calibrar la cámara para que esta muestre la imagen derecha y no distorsionada en los bordes dada la forma de la cámara, no alcanzamos a terminarla, pues al inicio de la clase perdimos mucho tiempo tratando de conectar el robot. Con todo, la continuaremos la siguiente clase.
+
+Así, en esta capacitación aprendí cómo estimar la distancia real de un objeto a la cámara, usando relaciones geométricas, y también a hacer que la cámara detecte más de un objeto (en este caso, color).
