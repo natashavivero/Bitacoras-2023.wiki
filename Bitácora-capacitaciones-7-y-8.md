@@ -8,4 +8,4 @@ Logramos terminar este desafío sin mayores complicaciones, ya que fue bastante 
 
 Además, se repartieron los proyectos con los que se trabajará el resto de las capacitaciones. En nuestro caso (Grupo 9) nos tocó "Clasificación de aves de humedal", proyecto que consistirá en utilizar machine learning para la detección de aves de humedal. Tuvimos una reunión con los tutores del proyecto, y nos organizamos para la creación de la carta gantt y la coordinación de la reunión con la contraparte (Reintegrando Humedales).
 
-En este sentido, aprendí sobre Machine Learning y cómo utilizarla para detectar objetos, lo cual será crucial a la hora de desarrollar nuestro proyecto, y comprendí cómo implementar un sistema de autonomía de nivel 3.
+En este sentido, aprendí sobre Machine Learning y cómo utilizarla para detectar objetos, lo cual será crucial a la hora de desarrollar nuestro proyecto, y comprendí cómo implementar un sistema de autonomía de nivel 3. También quedé contenta con el proyecto, ya que es un área que me interesa, me encantan los animales y era la primera en mis intereses.
